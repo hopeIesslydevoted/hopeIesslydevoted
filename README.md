@@ -1,4 +1,7 @@
-<p align=center> 
+i like drawing disgusting furry yurislop
+
+![1000034147](https://github.com/user-attachments/assets/aafb4744-0a1f-4e89-8835-838784046939)
+
     
 [![Hits](https://hits.sh/github.com/hopeIesslydevoted.svg?label=mizuenalings%20%E2%99%A1&color=876b6b&labelColor=fff7db)](https://hits.sh/github.com/hopeIesslydevoted/)
 
