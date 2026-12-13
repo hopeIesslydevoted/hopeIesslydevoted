@@ -1,6 +1,8 @@
 i dont have an updated design for ena yet😢😢😢#sad
 
-![](https://github.com/user-attachments/assets/26300663-93c5-4904-8e7a-01eea4bf2075) ![](https://github.com/user-attachments/assets/2bcac30c-4072-4eef-bb6d-3e70269751c5) ![](src="https://github.com/user-attachments/assets/f712932a-9690-4c9e-8144-32206aee9e01) 
+![](https://github.com/user-attachments/assets/26300663-93c5-4904-8e7a-01eea4bf2075) ![](https://github.com/user-attachments/assets/2bcac30c-4072-4eef-bb6d-3e70269751c5) ![](https://github.com/user-attachments/assets/630fc428-a5c5-454a-b10e-5d48064c838a) 
+
+ 
 
 
 
