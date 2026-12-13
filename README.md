@@ -1,6 +1,10 @@
-i like drawing disgusting furry yurislop
+i dont have an updated design for ena yet😢😢😢#sad
 
-![1000034147](https://github.com/user-attachments/assets/aafb4744-0a1f-4e89-8835-838784046939)
+![](https://github.com/user-attachments/assets/26300663-93c5-4904-8e7a-01eea4bf2075) ![](https://github.com/user-attachments/assets/2bcac30c-4072-4eef-bb6d-3e70269751c5) ![](src="https://github.com/user-attachments/assets/f712932a-9690-4c9e-8144-32206aee9e01) 
+
+
+
+
 
     
 [![Hits](https://hits.sh/github.com/hopeIesslydevoted.svg?label=mizuenalings%20%E2%99%A1&color=876b6b&labelColor=fff7db)](https://hits.sh/github.com/hopeIesslydevoted/)
